@@ -1,0 +1,68 @@
+<!DOCTYPE html>
+<html>
+<head>
+    <head>
+    <title>Dashboard</title>
+
+    <link rel="stylesheet" href="/static/style.css">
+
+    <link href="https://fonts.googleapis.com/css2?family=Poppins:wght@300;400;500;600;700&display=swap"
+          rel="stylesheet">
+</head>
+</head>
+<body>
+
+<div class="container">
+
+<h1 class="title">Skillpath AI Dashboard</h1>
+<p class="subtitle">
+Real-Time Student Performance Insights
+</p>
+
+<div class="navbar">
+
+<a href="/students"><button class="btn">Students</button></a>
+
+<a href="/network"><button class="btn">Network</button></a>
+
+<a href="/predict"><button class="btn">Prediction</button></a>
+
+<a href="/recommendation"><button class="btn">Courses</button></a>
+
+<a href="/"><button class="btn">Logout</button></a>
+
+</div>
+
+<div class="cards">
+
+<div class="card">
+<h2>📚 Attendance</h2>
+<p>{{avg_attendance}}%</p>
+</div>
+
+<div class="card">
+<h2>🙋 Participation</h2>
+<p>{{avg_participation}}%</p>
+</div>
+
+<div class="card">
+<h2>🌐 Bandwidth</h2>
+<p>{{total_bandwidth}} Mbps</p>
+</div>
+
+<div class="card">
+<h2>⚠ Risk Students</h2>
+<p>{{risk_students}}</p>
+</div>
+
+<div class="card">
+<h2>🏆 Top Student</h2>
+<p>{{top_student}}</p>
+</div>
+
+</div>
+
+</div>
+
+</body>
+</html>
